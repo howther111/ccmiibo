@@ -554,6 +554,7 @@ def create_chrome_options() -> Options:
     options.add_argument("--disable-features=Translate")
     options.add_argument("--no-first-run")
     options.add_argument("--no-default-browser-check")
+    options.add_argument("--lang=ja")
     options.add_experimental_option("excludeSwitches", ["enable-automation", "enable-logging"])
     options.add_experimental_option("useAutomationExtension", False)
     return options
